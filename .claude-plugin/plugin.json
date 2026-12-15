@@ -1,0 +1,28 @@
+{
+  "name": "leaguenight",
+  "version": "1.0.0",
+  "description": "Fixtures, standings and dates: round robin schedule, standings table, match day plan, season plan.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://league-night.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/leaguenight-plugin",
+  "license": "MIT",
+  "keywords": [
+    "match",
+    "plan",
+    "robin",
+    "round",
+    "schedule",
+    "season",
+    "standings",
+    "table",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "LeagueNight",
+  "documentationUrl": "https://league-night.magicteams.ai/",
+  "supportUrl": "https://league-night.magicteams.ai/support",
+  "privacyPolicyUrl": "https://league-night.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://league-night.magicteams.ai/terms"
+}

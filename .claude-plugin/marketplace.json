@@ -1,0 +1,14 @@
+{
+  "name": "leaguenight",
+  "description": "LeagueNight: Fixtures, standings and dates.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "leaguenight",
+      "source": "./",
+      "description": "Fixtures, standings and dates: round robin schedule, standings table, match day plan, season plan."
+    }
+  ]
+}
