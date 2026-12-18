@@ -4,14 +4,8 @@ Fixtures, standings and dates. A Claude plugin by Magicteams AI that connects th
 
 Tools: Round robin schedule, Standings table, Match day plan, Season plan.
 
-- Website: https://league-night.magicteams.ai/
-- Privacy: https://league-night.magicteams.ai/privacy
-- Terms: https://league-night.magicteams.ai/terms
-- Support: https://league-night.magicteams.ai/support
+The website, privacy policy, terms and support page are listed in this plugin's manifest.
 
-Install in Claude Code:
+## Install in Claude Code
 
-```
-/plugin marketplace add everyai-com/leaguenight-plugin
-/plugin install leaguenight@leaguenight
-```
+Add this repository as a plugin marketplace in Claude Code, then install the plugin from it.
